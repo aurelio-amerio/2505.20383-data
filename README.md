@@ -11,7 +11,7 @@ The Cherenkov Telescope Array Observatory (CTAO) will be a ground-based Cherenko
 
 ## Repository Contents
 
-This repository contains CSV files providing the sensitivity limits derived in the paper for an integration time of 50 hours. The data covers both Dark Matter annihilation and decay scenarios across various standard model channels ($b\bar{b}$, $e^+e^-$, $\tau^+\tau^-$, $W^+W^-$).
+This repository contains CSV files providing the sensitivity limits derived in the paper for an integration time of 50 hours. The data covers both Dark Matter annihilation and decay scenarios across various channels ($b\bar{b}$, $e^+e^-$, $\tau^+\tau^-$, $W^+W^-$).
 
 ### Data Format
 
