@@ -1,4 +1,5 @@
 # Dark matter and galaxy cross-correlations with the Cherenkov Telescope Array Observatory
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17704724.svg)](https://doi.org/10.5281/zenodo.17704724)
 
 This repository contains the data associated with the paper [**arXiv:2505.20383**](https://arxiv.org/abs/2505.20383).
 
